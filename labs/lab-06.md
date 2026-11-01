@@ -160,7 +160,7 @@ const obj = JSON.parse(json);
 
 ## ▶️ Хід роботи
 
-Приклад виконання лабораторної роботи ([📦 навчальний додаток](assets/lab06-flaskProject2API-frontend.zip))
+Приклад виконання лабораторної роботи ([📦 навчальний додаток](assets/lab06-flaskProject-api-frontend.zip))
 
 
 ### 1. Підготовка проєкту
